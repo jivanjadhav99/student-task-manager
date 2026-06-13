@@ -3,9 +3,9 @@ import mysql.connector
 def get_database_connection():
 
     connection = mysql.connector.connect(
-        host="localhost",
-        user="root",
-        password="tanvir",
+        host="gateway01.ap-southeast-1.prod.aws.tidbcloud.com",
+        user="2B7GncnsxkbqyZV.root",
+        password="GkSt90eDT8kyNIpo",
         database="student_task_manag"
     )
 
